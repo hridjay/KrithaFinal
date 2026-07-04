@@ -1,0 +1,58 @@
+[
+  {
+    "id": "editorial-1",
+    "title": "Editorial 1",
+    "pdf": "assets/pdfs/magazinefinaltest1.pdf",
+    "previewImage": "assets/previews/magazinefinaltest1.png",
+    "previewText": "The Fragile Shield: Anthropogenic Dynamics, Halocarbon Chemistry, and the Modern State of Ozone Depletion The Earth\u2019s biosphere is shielded from the full intensity of solar ultraviolet (UV) radiation by a remarkably sparse layer of triatomic oxygen molecules situated high within the stratosphere. This structure, commonly known as the ozone layer, serves as a fundamental planetary filter. Without it, the high-energy wavelengths of solar radiation would systematically dismantle the molecular bonds of nucleic acids and proteins, rendering terrestrial life untenable."
+  },
+  {
+    "id": "editorial-2",
+    "title": "Editorial 2",
+    "pdf": "assets/pdfs/magazinefinaltest2.pdf",
+    "previewImage": "assets/previews/magazinefinaltest2.png",
+    "previewText": "The Quantum Threat to Modern Cryptography: Shor\u2019s Algorithm, Post-Quantum Architecture, and the Transition to Lattice-Based Security The modern global economy relies on a foundational layer of mathematics to protect sensitive digital infrastructure. Every financial transaction, encrypted communication channel, corporate database, and military command system depends on cryptographic algorithms to guarantee confidentiality, integrity, and authenticity. These systems operate on an underlying assumption: certain mathematical problems are easy to perform in one direction but virtually impossible to reverse within a human lifespan using classical computers."
+  },
+  {
+    "id": "editorial-3",
+    "title": "Editorial 3",
+    "pdf": "assets/pdfs/magazinefinaltest3.pdf",
+    "previewImage": "assets/previews/magazinefinaltest3.png",
+    "previewText": "The Fabric of Spacetime: Newtonian Mechanics, General Relativity, and the Cosmic Geometric Revolution For nearly two centuries, the universe operated like a massive, predictable clockwork machine. This view was anchored by Sir Isaac Newton\u2019s formulation of universal gravitation, which perfectly explained the falling of an apple and the orbiting of planets with a single, elegant mathematical framework. However, as observational astronomy progressed and the speed of light was recognized as an absolute cosmic limit, the classical clockwork began to crack."
+  },
+  {
+    "id": "editorial-4",
+    "title": "Editorial 4",
+    "pdf": "assets/pdfs/magazinefinaltest4.pdf",
+    "previewImage": "assets/previews/magazinefinaltest4.png",
+    "previewText": "Cellular Renegades: Oncogenic Transformation, Classical Therapeutics, and the Molecular Frontiers of Oncology Cancer is not a single disease, but a vast collection of more than two hundred distinct clinical conditions sharing a singular, lethal hallmark: the uncoupling of cellular proliferation from physiological regulatory control. In a healthy organism, cellular division, differentiation, and programmed cell death are strictly governed by an intricate network of biochemical signaling pathways. When genetic mutations systematically dismantle these control mechanisms, a cell lineage can transform into an autonomous, evolutionary entity that replicates unchecked, invades surrounding tissues,"
+  },
+  {
+    "id": "editorial-5",
+    "title": "Editorial 5",
+    "pdf": "assets/pdfs/magazinefinaltest5.pdf",
+    "previewImage": "assets/previews/magazinefinaltest5.png",
+    "previewText": "From Mysticism to Matrix: The Atomic Architecture and Evolution of the Periodic Table The modern periodic table of elements is not merely a classification chart hanging on laboratory walls; it is a profound map of subatomic reality. It organizes the foundational building blocks of matter in a way that reveals the deepest laws of quantum mechanics, atomic structure, and chemical reactivity. However, this elegant organization did not emerge overnight."
+  },
+  {
+    "id": "editorial-6",
+    "title": "Editorial 6",
+    "pdf": "assets/pdfs/magazinefinaltest6.pdf",
+    "previewImage": "assets/previews/magazinefinaltest6.png",
+    "previewText": "The Algorithmic Engine of Life: Classical Darwinism, the Modern Synthesis, and the Molecular Dynamics of Evolution For millennia, the staggering diversity of terrestrial life and the precise adaptation of organisms to their environments were viewed as static phenomena. Organisms were widely believed to be immutable, designed explicitly for their respective ecological niches. This static worldview was dismantled in 1859 when Charles Darwin published On the Origin of Species by Means of Natural Selection."
+  },
+  {
+    "id": "editorial-7",
+    "title": "Editorial 7",
+    "pdf": "assets/pdfs/magazinefinaltest7.pdf",
+    "previewImage": "assets/previews/magazinefinaltest7.png",
+    "previewText": "The Unseen Force: Electrostatics, Electrochemistry, and the Electrification of Human Civilization Of all the fundamental forces governing the universe, none has reshaped human civilization as profoundly as electromagnetism. Today, electricity is so seamlessly integrated into daily life that it is treated like an invisible utility\u2014available at the flip of a switch. Yet, for the vast majority of human history, electricity was viewed as a terrifying, chaotic phenomenon, limited to the flashes of lightning bolts or the strange properties of static friction."
+  },
+  {
+    "id": "editorial-8",
+    "title": "Editorial 8",
+    "pdf": "assets/pdfs/magazinefinaltest8.pdf",
+    "previewImage": "assets/previews/magazinefinaltest8.png",
+    "previewText": "The Symbiotic Nexus: Emergent Complexity, Thermodynamics, and the Science of Life Life is the most complex physical phenomenon in the known universe. For centuries, science struggled to define what separates a living organism from an inanimate rock or a collection of dead chemicals. Early thinkers attributed the spark of life to a mystical, unmeasurable force\u2014a concept known as vitalism."
+  }
+]

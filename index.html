@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Krithathmika | Digital Science Magazine</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">K</span>
+        <div>
+          <strong>Krithathmika</strong>
+          <span>High-school Science Magazine</span>
+        </div>
+      </div>
+      <nav class="nav-actions" aria-label="Magazine sections">
+        <button type="button" data-target="cover">Cover</button>
+        <button type="button" data-target="editorials">Editorials</button>
+        <button type="button" data-target="images">Images</button>
+      </nav>
+    </header>
+
+    <main class="reader">
+      <section class="book-frame" aria-label="Krithathmika two-page reader">
+        <button class="turn-zone turn-zone-left" type="button" aria-label="Previous page"></button>
+        <div class="book" id="book" aria-live="polite">
+          <article class="book-page left-page" id="leftPage"></article>
+          <article class="book-page right-page" id="rightPage"></article>
+          <article class="turning-sheet" id="turningSheet" aria-hidden="true"></article>
+        </div>
+        <button class="turn-zone turn-zone-right" type="button" aria-label="Next page"></button>
+      </section>
+
+      <footer class="reader-footer">
+        <button class="icon-button" type="button" id="prevBtn" aria-label="Previous page">&lsaquo;</button>
+        <div>
+          <span id="pageLabel">Pages 1-2</span>
+          <div class="progress-track"><span id="progressBar"></span></div>
+        </div>
+        <button class="icon-button" type="button" id="nextBtn" aria-label="Next page">&rsaquo;</button>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
